@@ -21,6 +21,8 @@ const nextConfig = {
   experimental: {
     optimizeCss: true,
   },
+  // Disable static export for Vercel deployment
+  output: undefined,
   // Headers for security and performance
   async headers() {
     return [
@@ -58,5 +60,6 @@ const nextConfig = {
 };
 
 export default nextConfig;
+
 
 

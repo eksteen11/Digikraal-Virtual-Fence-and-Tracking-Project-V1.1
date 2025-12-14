@@ -69,23 +69,23 @@ export default function MapView({
                 <p className="text-sm text-muted-foreground">
                   Tag: {loc.animal.tagId}
                 </p>
-                <p className="text-sm">Breed: {loc.animal.breed}</p>
+                {loc.animal.breed && <p className="text-sm">Breed: {loc.animal.breed}</p>}
                 <p className="text-sm">
                   Health:{" "}
                   <span
                     className={
-                      loc.animal.healthStatus === "healthy"
+                      loc.animal.health.status === "healthy"
                         ? "text-green-600"
-                        : loc.animal.healthStatus === "alert"
+                        : loc.animal.health.status === "warning"
                         ? "text-yellow-600"
                         : "text-red-600"
                     }
                   >
-                    {loc.animal.healthStatus}
+                    {loc.animal.health.status}
                   </span>
                 </p>
                 <p className="text-xs text-muted-foreground mt-1">
-                  Battery: {loc.animal.batteryLevel}%
+                  Battery: {loc.animal.collar.batteryLevel}%
                 </p>
               </div>
             </Popup>
@@ -95,4 +95,5 @@ export default function MapView({
     </div>
   )
 }
+
 

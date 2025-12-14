@@ -21,8 +21,8 @@ export default function TermsPage() {
             <strong>Last updated:</strong> {new Date().toLocaleDateString('en-ZA', { year: 'numeric', month: 'long', day: 'numeric' })}
           </p>
           <p>
-            Please read these Terms of Service ("Terms") carefully before using Digikraal's website, 
-            products, and services (collectively, the "Service"). By accessing or using our Service, 
+            Please read these Terms of Service (&quot;Terms&quot;) carefully before using Digikraal&apos;s website, 
+            products, and services (collectively, the &quot;Service&quot;). By accessing or using our Service, 
             you agree to be bound by these Terms.
           </p>
         </section>
@@ -30,7 +30,7 @@ export default function TermsPage() {
         <section>
           <h2 className="text-2xl font-semibold text-slate-900 mb-4">1. Acceptance of Terms</h2>
           <p>
-            By accessing or using Digikraal's Service, you acknowledge that you have read, understood, 
+            By accessing or using Digikraal&apos;s Service, you acknowledge that you have read, understood, 
             and agree to be bound by these Terms and our Privacy Policy. If you do not agree to these Terms, 
             you may not use our Service.
           </p>
@@ -191,4 +191,5 @@ export default function TermsPage() {
     </div>
   );
 }
+
 

@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import { getPastureData, type PastureUtilization } from '@/lib/mockData';
 
+export const dynamic = 'force-dynamic'
+
 export async function GET(request: Request) {
   try {
     const { searchParams } = new URL(request.url);

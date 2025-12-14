@@ -14,7 +14,7 @@ export default function LoginPage() {
         <LoginForm />
         <div className="text-center">
           <p className="text-sm text-muted-foreground">
-            Don't have an account?{" "}
+            Don&apos;t have an account?{" "}
             <Link href="/signup" className="text-primary hover:underline font-medium">
               Sign up
             </Link>
@@ -24,4 +24,5 @@ export default function LoginPage() {
     </div>
   );
 }
+
 

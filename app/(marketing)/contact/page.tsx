@@ -58,7 +58,7 @@ export default function ContactPage() {
                 <div className="p-8 bg-green-50 border-2 border-green-200 rounded-lg text-center">
                   <CheckCircle className="w-16 h-16 text-green-600 mx-auto mb-4" />
                   <h3 className="text-2xl font-semibold text-green-900 mb-2">Thank You!</h3>
-                  <p className="text-green-700">We'll get back to you within 24 hours.</p>
+                  <p className="text-green-700">We&apos;ll get back to you within 24 hours.</p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
@@ -196,7 +196,7 @@ export default function ContactPage() {
                 <ol className="space-y-3 text-sm text-slate-600">
                   <li className="flex items-start">
                     <span className="font-semibold text-green-600 mr-2">1.</span>
-                    <span>We'll review your inquiry within 24 hours</span>
+                    <span>We&apos;ll review your inquiry within 24 hours</span>
                   </li>
                   <li className="flex items-start">
                     <span className="font-semibold text-green-600 mr-2">2.</span>
@@ -204,7 +204,7 @@ export default function ContactPage() {
                   </li>
                   <li className="flex items-start">
                     <span className="font-semibold text-green-600 mr-2">3.</span>
-                    <span>We'll provide a customized solution and quote</span>
+                    <span>We&apos;ll provide a customized solution and quote</span>
                   </li>
                   <li className="flex items-start">
                     <span className="font-semibold text-green-600 mr-2">4.</span>
@@ -232,4 +232,5 @@ export default function ContactPage() {
     </>
   );
 }
+
 

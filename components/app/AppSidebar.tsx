@@ -80,10 +80,11 @@ export function AppSidebar({ user }: AppSidebarProps) {
       <div className="p-4 border-t">
         <div className="text-xs text-muted-foreground">
           <p className="font-medium text-foreground mb-1">Role: {user.role}</p>
-          {user.farmName && <p>{user.farmName}</p>}
+          {user.farmId && <p>Farm: {user.farmId}</p>}
         </div>
       </div>
     </aside>
   );
 }
+
 

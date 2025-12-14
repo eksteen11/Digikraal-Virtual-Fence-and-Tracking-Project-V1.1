@@ -21,7 +21,7 @@ export default function PrivacyPage() {
             <strong>Last updated:</strong> {new Date().toLocaleDateString('en-ZA', { year: 'numeric', month: 'long', day: 'numeric' })}
           </p>
           <p>
-            Digikraal ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy 
+            Digikraal (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) is committed to protecting your privacy. This Privacy Policy 
             explains how we collect, use, disclose, and safeguard your information when you use our website, 
             products, and services.
           </p>
@@ -105,7 +105,7 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="text-2xl font-semibold text-slate-900 mb-4">Your Rights (POPIA Compliance)</h2>
-          <p>Under South Africa's Protection of Personal Information Act (POPIA), you have the right to:</p>
+          <p>Under South Africa&apos;s Protection of Personal Information Act (POPIA), you have the right to:</p>
           <ul className="list-disc pl-6 space-y-2">
             <li>Access your personal information</li>
             <li>Correct inaccurate or incomplete information</li>
@@ -132,7 +132,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="text-2xl font-semibold text-slate-900 mb-4">Children's Privacy</h2>
+          <h2 className="text-2xl font-semibold text-slate-900 mb-4">Children&apos;s Privacy</h2>
           <p>
             Our services are not intended for individuals under the age of 18. We do not knowingly collect 
             personal information from children.
@@ -151,7 +151,7 @@ export default function PrivacyPage() {
           <h2 className="text-2xl font-semibold text-slate-900 mb-4">Changes to This Policy</h2>
           <p>
             We may update this Privacy Policy from time to time. We will notify you of any material changes by 
-            posting the new policy on this page and updating the "Last updated" date.
+            posting the new policy on this page and updating the &quot;Last updated&quot; date.
           </p>
         </section>
 
@@ -188,4 +188,5 @@ export default function PrivacyPage() {
     </div>
   );
 }
+
 

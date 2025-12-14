@@ -45,7 +45,7 @@ export function Testimonial({
               <CardContent className="pt-6">
                 <Quote className="absolute -top-4 left-6 h-8 w-8 text-primary/20" />
                 <p className="mb-6 text-muted-foreground">
-                  "{testimonial.content}"
+                  &quot;{testimonial.content}&quot;
                 </p>
                 {testimonial.rating && (
                   <div className="mb-4 flex gap-1">
@@ -90,4 +90,5 @@ export function Testimonial({
     </Section>
   )
 }
+
 

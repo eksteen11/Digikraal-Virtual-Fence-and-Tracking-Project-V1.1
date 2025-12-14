@@ -21,7 +21,7 @@ export default function AboutPage() {
             About Digikraal
           </h1>
           <p className="text-xl text-slate-600 leading-relaxed">
-            We're building the digital infrastructure that empowers South African farmers 
+            We&apos;re building the digital infrastructure that empowers South African farmers 
             to protect their livestock, optimize their operations, and secure their livelihoods.
           </p>
         </div>
@@ -119,7 +119,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-slate-900 mb-4">Our Approach</h2>
-            <p className="text-xl text-slate-600">How we're different</p>
+            <p className="text-xl text-slate-600">How we&apos;re different</p>
           </div>
           <div className="grid md:grid-cols-2 gap-8">
             {[
@@ -192,7 +192,7 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold mb-6">Join Us in Transforming African Agriculture</h2>
           <p className="text-xl text-green-50 mb-8">
-            Whether you're a farmer, investor, or partner, we'd love to hear from you.
+            Whether you&apos;re a farmer, investor, or partner, we&apos;d love to hear from you.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -214,4 +214,5 @@ export default function AboutPage() {
     </>
   );
 }
+
 

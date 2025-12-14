@@ -146,3 +146,4 @@ export default function FenceNode3D({ className }: FenceNode3DProps) {
   );
 }
 
+

@@ -1,5 +1,5 @@
 import { getServerSession } from "next-auth";
-import { authOptions } from "./auth";
+import { authOptions } from "./auth-config";
 import { User } from "@/types";
 
 export interface SessionUser extends User {
@@ -8,7 +8,6 @@ export interface SessionUser extends User {
   name: string;
   role: "farmer" | "admin" | "viewer";
   farmId?: string;
-  farmName?: string;
 }
 
 export async function getCurrentUser(): Promise<SessionUser | null> {
@@ -24,7 +23,7 @@ export async function getCurrentUser(): Promise<SessionUser | null> {
     name: session.user.name || "",
     role: (session.user as any).role || "viewer",
     farmId: (session.user as any).farmId,
-    farmName: (session.user as any).farmName,
+    createdAt: new Date(),
   };
 }
 
@@ -47,4 +46,5 @@ export async function requireRole(allowedRoles: ("farmer" | "admin" | "viewer")[
   
   return user;
 }
+
 

@@ -36,7 +36,6 @@ export const authOptions: NextAuthOptions = {
           name: user.name,
           role: user.role,
           farmId: user.farmId,
-          farmName: user.farmName,
         }
       },
     }),
@@ -47,7 +46,7 @@ export const authOptions: NextAuthOptions = {
         token.id = user.id
         token.role = (user as any).role
         token.farmId = (user as any).farmId
-        token.farmName = (user as any).farmName
+        // farmName removed - not in User type
       }
       return token
     },
@@ -56,7 +55,7 @@ export const authOptions: NextAuthOptions = {
         session.user.id = token.id as string
         session.user.role = token.role as User["role"]
         session.user.farmId = token.farmId as string | undefined
-        session.user.farmName = token.farmName as string | undefined
+        // farmName removed - not in User type
       }
       return session
     },
@@ -71,4 +70,5 @@ export const authOptions: NextAuthOptions = {
   },
   secret: process.env.NEXTAUTH_SECRET || "digikraal-secret-key-change-in-production",
 }
+
 

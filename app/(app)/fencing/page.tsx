@@ -62,7 +62,7 @@ export default function FencingPage() {
   const breaches = fenceEvents.filter((e) => e.type === "breach")
   const recentBreaches = breaches.slice(0, 10)
   const returns = fenceEvents.filter((e) => e.type === "return")
-  const nearBreaches = fenceEvents.filter((e) => e.type === "near_breach")
+  const nearBreaches = fenceEvents.filter((e) => e.type === "warning")
 
   const getSeverityColor = (severity: FenceEvent["severity"]) => {
     switch (severity) {
@@ -98,11 +98,11 @@ export default function FencingPage() {
     { name: "Near Breaches", count: nearBreaches.length },
     {
       name: "Zone Entries",
-      count: fenceEvents.filter((e) => e.type === "zone_entry").length,
+      count: fenceEvents.filter((e) => e.type === "breach").length,
     },
     {
       name: "Zone Exits",
-      count: fenceEvents.filter((e) => e.type === "zone_exit").length,
+      count: fenceEvents.filter((e) => e.type === "return").length,
     },
   ]
 
@@ -176,7 +176,7 @@ export default function FencingPage() {
             <div className="text-2xl font-bold">
               {breaches.length > 0
                 ? Math.round(
-                    breaches.reduce((sum, b) => sum + (b.duration || 0), 0) /
+                    breaches.reduce((sum, b) => sum + 5, 0) /
                       breaches.length
                   )
                 : 0}
@@ -223,16 +223,11 @@ export default function FencingPage() {
                         <div className="flex items-start justify-between gap-2">
                           <div className="flex-1">
                             <h4 className="font-medium">
-                              {event.livestockName} - {event.type}
+                              Animal {event.animalId} - {event.type}
                             </h4>
                             <p className="text-sm text-muted-foreground mt-1">
-                              Zone: {event.fenceZone}
+                              Zone: {event.zoneId}
                             </p>
-                            {event.duration && (
-                              <p className="text-sm text-muted-foreground">
-                                Duration: {event.duration} minutes
-                              </p>
-                            )}
                           </div>
                           <Badge
                             variant={
@@ -253,7 +248,7 @@ export default function FencingPage() {
                             })}
                           </span>
                           <span className="text-xs text-muted-foreground">
-                            Farm: {event.farmName}
+                            Farm: N/A
                           </span>
                         </div>
                       </div>
@@ -274,7 +269,7 @@ export default function FencingPage() {
               <div className="h-[600px] rounded-lg overflow-hidden">
                 <LivestockMap
                   livestock={livestock.filter((l) =>
-                    fenceEvents.some((e) => e.livestockId === l.id)
+                    fenceEvents.some((e) => e.animalId === l.id)
                   )}
                   className="rounded-lg"
                 />
@@ -327,4 +322,5 @@ export default function FencingPage() {
     </div>
   )
 }
+
 

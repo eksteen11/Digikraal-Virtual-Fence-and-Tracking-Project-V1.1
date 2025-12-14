@@ -9,7 +9,15 @@ import type { User } from "@/types"
 export async function getCurrentUser(): Promise<User | null> {
   try {
     const session = await getServerSession(authOptions)
-    return session?.user || null
+    if (!session?.user) return null
+    return {
+      id: (session.user as any).id || "",
+      email: session.user.email || "",
+      name: session.user.name || "",
+      role: (session.user as any).role || "viewer",
+      farmId: (session.user as any).farmId,
+      createdAt: new Date(),
+    }
   } catch (error) {
     console.error("Error getting current user:", error)
     return null
@@ -52,4 +60,5 @@ export function canManageLivestock(user: User | null): boolean {
 export function canViewAnalytics(user: User | null): boolean {
   return hasAnyRole(user, ["admin", "farmer", "viewer"])
 }
+
 

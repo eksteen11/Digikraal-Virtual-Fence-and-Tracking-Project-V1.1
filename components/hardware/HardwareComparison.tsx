@@ -207,3 +207,4 @@ export default function HardwareComparison({ className }: HardwareComparisonProp
   );
 }
 
+

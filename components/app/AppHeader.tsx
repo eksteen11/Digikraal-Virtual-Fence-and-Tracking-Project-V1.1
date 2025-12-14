@@ -30,9 +30,9 @@ export function AppHeader({ user }: AppHeaderProps) {
       <div className="container flex h-16 items-center justify-between px-4">
         <div className="flex items-center space-x-4">
           <h1 className="text-xl font-bold text-primary">Digikraal</h1>
-          {user.farmName && (
+          {user.farmId && (
             <span className="text-sm text-muted-foreground">
-              {user.farmName}
+              {user.farmId}
             </span>
           )}
         </div>
@@ -68,4 +68,5 @@ export function AppHeader({ user }: AppHeaderProps) {
     </header>
   );
 }
+
 

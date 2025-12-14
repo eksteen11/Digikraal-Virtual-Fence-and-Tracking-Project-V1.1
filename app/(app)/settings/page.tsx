@@ -38,10 +38,10 @@ export default async function SettingsPage() {
             <p className="text-sm font-medium">Role</p>
             <p className="text-sm text-muted-foreground capitalize">{user.role}</p>
           </div>
-          {user.farmName && (
+          {user.farmId && (
             <div>
-              <p className="text-sm font-medium">Farm</p>
-              <p className="text-sm text-muted-foreground">{user.farmName}</p>
+              <p className="text-sm font-medium">Farm ID</p>
+              <p className="text-sm text-muted-foreground">{user.farmId}</p>
             </div>
           )}
         </CardContent>
@@ -53,4 +53,5 @@ export default async function SettingsPage() {
     </div>
   );
 }
+
 

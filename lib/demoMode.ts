@@ -27,7 +27,7 @@ let demoModeState: DemoModeState = {
   simulationSpeed: 1.0,
 };
 
-let refreshIntervalId: number | null = null;
+let refreshIntervalId: ReturnType<typeof setInterval> | null = null;
 
 export function getDemoModeState(): DemoModeState {
   return { ...demoModeState };

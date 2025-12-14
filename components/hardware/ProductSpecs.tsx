@@ -200,3 +200,4 @@ export default function ProductSpecs({ product, className }: ProductSpecsProps) 
 }
 
 
+

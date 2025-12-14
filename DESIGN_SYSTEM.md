@@ -169,3 +169,4 @@ Components are ready to be used in marketing pages. The next phase would be:
 3. Create component documentation/storybook (optional)
 4. Add animations and interactions (Framer Motion already installed)
 
+

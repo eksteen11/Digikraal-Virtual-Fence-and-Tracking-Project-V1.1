@@ -25,11 +25,9 @@ export function AlertList({
     switch (severity) {
       case "critical":
         return "bg-red-500"
-      case "high":
-        return "bg-orange-500"
-      case "medium":
+      case "warning":
         return "bg-yellow-500"
-      case "low":
+      case "info":
         return "bg-blue-500"
       default:
         return "bg-gray-500"
@@ -42,7 +40,7 @@ export function AlertList({
         return <AlertTriangle className="h-4 w-4" />
       case "health":
         return <XCircle className="h-4 w-4" />
-      case "fence_breach":
+      case "fence":
         return <Bell className="h-4 w-4" />
       default:
         return <Bell className="h-4 w-4" />
@@ -84,25 +82,25 @@ export function AlertList({
                     <div className="flex-1">
                       <h4 className="font-medium text-sm">{alert.title}</h4>
                       <p className="text-xs text-muted-foreground mt-1">
-                        {alert.description}
+                        {alert.message}
                       </p>
-                      {alert.livestockName && (
+                      {alert.animalId && (
                         <p className="text-xs text-muted-foreground mt-1">
-                          Livestock: {alert.livestockName}
+                          Animal: {alert.animalId}
                         </p>
                       )}
                     </div>
                     <Badge
                       variant={
-                        alert.status === "active"
+                        !alert.resolved
                           ? "destructive"
-                          : alert.status === "acknowledged"
+                          : alert.read
                           ? "secondary"
                           : "outline"
                       }
                       className="ml-2"
                     >
-                      {alert.status}
+                      {alert.resolved ? "Resolved" : "Active"}
                     </Badge>
                   </div>
                   <div className="flex items-center justify-between mt-2">
@@ -111,7 +109,7 @@ export function AlertList({
                         addSuffix: true,
                       })}
                     </span>
-                    {alert.status === "active" && (
+                    {!alert.resolved && (
                       <div className="flex gap-2">
                         {onAcknowledge && (
                           <Button
@@ -145,4 +143,5 @@ export function AlertList({
     </Card>
   )
 }
+
 

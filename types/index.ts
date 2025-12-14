@@ -42,6 +42,9 @@ export interface Animal {
   };
 }
 
+// Type alias for backward compatibility
+export type Livestock = Animal;
+
 // Virtual Fencing Types
 export interface FenceZone {
   id: string;
@@ -183,4 +186,5 @@ export interface DashboardStats {
   activeFenceZones: number;
   recentEvents: number; // last 24 hours
 }
+
 

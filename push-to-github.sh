@@ -50,3 +50,5 @@ echo "⬆️  Pushing to GitHub..."
 git push -u origin main
 
 echo "✅ Done! Check your GitHub repository: https://github.com/eksteen11/Digikraal-Virtual-Fence-and-Tracking-Project-V1.1"
+
+
